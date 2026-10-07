@@ -53,6 +53,17 @@ Focus:          Applied Machine Learning and Software Development
 
 <img src="https://skillicons.dev/icons?i=sklearn,pandas,numpy,jupyter" alt="Machine Learning and Data Science tools" />
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,pandas,numpy,matplotlib" alt="Machine Learning and Data Science" />
+
+</div>
+### Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,vercel,supabase" alt="Git, GitHub, VS Code, Jupyter, Vercel and Supabase" />
+
 </div>
 
 ---
