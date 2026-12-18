@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <sub>† &nbsp; COMPUTER SCIENCE &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; OPEN SOURCE &nbsp; †</sub>
+  <sub> &nbsp; COMPUTER SCIENCE &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; OPEN SOURCE &nbsp; </sub>
 </p>
 
 <h1 align="center">AASIR JAFFER LONE</h1>
@@ -21,11 +21,11 @@
 
 <p align="center">
   <a href="https://github.com/aasirjaffer13">GITHUB</a>
-  &nbsp; † &nbsp;
+  &nbsp;  &nbsp;
   <a href="https://www.linkedin.com/in/aasir-jaffer-88a826366/">LINKEDIN</a>
-  &nbsp; † &nbsp;
+  &nbsp;  &nbsp;
   <a href="https://aasir-jaffer-portfolio.vercel.app">PORTFOLIO</a>
-  &nbsp; † &nbsp;
+  &nbsp; &nbsp;
   <a href="mailto:aasirjaffer15@gmail.com">EMAIL</a>
 </p>
 
