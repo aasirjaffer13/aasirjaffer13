@@ -1,210 +1,197 @@
-<p align="center">
-  <img src="https://github.com/aasirjaffer13.png" width="112" alt="Aasir Jaffer Lone" />
-</p>
+<div align="center">
 
-<p align="center">
-  <sub> &nbsp; COMPUTER SCIENCE &nbsp; / &nbsp; MACHINE LEARNING &nbsp; / &nbsp; OPEN SOURCE &nbsp; </sub>
-</p>
+<img src=".github/assets/download.jpeg" width="100%" alt="Aasir Jaffer's selected hero artwork"/>
 
-<h1 align="center">AASIR JAFFER LONE</h1>
+<br/>
 
-<p align="center">
-  <strong>COMPUTER SCIENCE STUDENT &nbsp; · &nbsp; ML DEVELOPER &nbsp; · &nbsp; BUILDER</strong>
-  <br />
-  <em>Learn deeply. Build carefully. Keep questioning.</em>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:222222,100:000000&height=190&section=header&text=AASIR%20JAFFER%20LONE&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%2F%20ARTIFICIAL%20INTELLIGENCE%20%2F%20MACHINE%20LEARNING&descAlignY=66&descSize=12" width="100%" alt="Aasir Jaffer Lone — monochrome hero"/>
 
-<p align="center">
-  <img src="https://img.shields.io/github/stars/aasirjaffer13?style=for-the-badge&label=STARS&labelColor=000000&color=000000&logo=github&logoColor=ffffff" alt="GitHub stars" />
-  <img src="https://img.shields.io/github/followers/aasirjaffer13?style=for-the-badge&label=FOLLOWERS&labelColor=000000&color=000000&logo=github&logoColor=ffffff" alt="GitHub followers" />
-</p>
+[![GitHub](https://img.shields.io/badge/GITHUB-0b0b10?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasirjaffer13)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-222222?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aasir-jaffer-88a826366/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-666666?style=for-the-badge&logo=vercel&logoColor=white)](https://aasir-jaffer-portfolio.vercel.app)
+[![Email](https://img.shields.io/badge/EMAIL-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aasirjaffer15@gmail.com)
 
-<p align="center">
-  <a href="https://github.com/aasirjaffer13">GITHUB</a>
-  &nbsp;  &nbsp;
-  <a href="https://www.linkedin.com/in/aasir-jaffer-88a826366/">LINKEDIN</a>
-  &nbsp;  &nbsp;
-  <a href="https://aasir-jaffer-portfolio.vercel.app">PORTFOLIO</a>
-  &nbsp; &nbsp;
-  <a href="mailto:aasirjaffer15@gmail.com">EMAIL</a>
-</p>
+`VIT BHOPAL` • `B.TECH CSE` • `AI / ML`
 
-<hr />
+**Learn deeply. Build carefully. Keep questioning.**
 
-<h2 align="center">Ⅰ &nbsp; KNOW ABOUT ME</h2>
+</div>
+
+---
+
+## 01 / ABOUT
 
 <table>
-  <tr>
-    <td width="70%" valign="middle">
-      <h3>Curious by nature. Engineering in progress.</h3>
-      <p>
-        I'm a second-year B.Tech Computer Science student at
-        <strong>VIT Bhopal</strong>, focused on Artificial Intelligence and Machine Learning.
-      </p>
-      <p>
-        I enjoy understanding how intelligent systems work, experimenting with models,
-        and turning ideas into practical software. My interests currently sit around
-        <strong>machine learning, computer vision, OCR, natural language processing,
-        and language technology</strong>.
-      </p>
-      <p>
-        I believe good engineering starts with fundamentals: understand the problem,
-        build with intention, evaluate honestly, and improve through iteration.
-      </p>
-      <p><em>Build things that are useful. Understand the things you build.</em></p>
-    </td>
-    <td width="30%" align="center" valign="middle">
-      <img src=".github/assets/download.jpeg" width="100%" />
-    </td>
-  </tr>
+<tr>
+<td width="62%" valign="top">
+
+### Curious about how intelligence is built.
+
+I'm a second-year Computer Science student at VIT Bhopal, focused on Artificial Intelligence and Machine Learning.
+
+I like working where ideas meet implementation: building ML experiments, exploring computer vision, learning software engineering, and creating tools with a purpose.
+
+A recurring interest of mine is technology for underrepresented languages, especially Kashmiri. I want to build things that are technically meaningful and culturally useful.
+
+</td>
+<td width="38%" valign="middle">
+
+<div align="center">
+
+**CURIOUS BY NATURE. BUILT THROUGH EXPERIMENTATION.**
+
+</div>
+
+</td>
+</tr>
 </table>
 
-<hr />
+<div align="center">
 
-<h2 align="center">Ⅱ &nbsp; THE WORK</h2>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:333333,100:000000&height=3&section=header" width="100%" alt=""/>
+
+</div>
+
+## 02 / FEATURED BUILDS
+
+*Ideas are easy. Building them is the interesting part.*
 
 <table>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/aasirjaffer13/Adab-For-Kashaer">ADAB FOR KASHEER</a></h3>
-      <p>
-        A digital-literature initiative focused on preserving and making Kashmiri
-        literary heritage more accessible. Exploring an archive experience with
-        language-support features.
-      </p>
-      <p><sub>VITE &nbsp; · &nbsp; SUPABASE &nbsp; · &nbsp; DIGITAL PRESERVATION</sub></p>
-      <p><strong>STATUS:</strong> IN DEVELOPMENT</p>
+<tr>
+<td width="50%" valign="top">
 
-      <h3>KASHMIRI OCR</h3>
-      <p>
-        An OCR experimentation project for Kashmiri-script text recognition,
-        involving dataset preparation, vocabulary development, model training,
-        and evaluation.
-      </p>
-      <p><sub>OCR &nbsp; · &nbsp; COMPUTER VISION &nbsp; · &nbsp; DEEP LEARNING</sub></p>
-      <p><strong>STATUS:</strong> EXPERIMENTAL WORK</p>
+### ◈ ADAB FOR KASHEER
 
-      <h3>YECHUFRAUD</h3>
-      <p>
-        A planned machine-learning project exploring fraud detection and
-        security-focused analytics, from data exploration and model evaluation
-        towards a usable application.
-      </p>
-      <p><sub>MACHINE LEARNING &nbsp; · &nbsp; FRAUD DETECTION &nbsp; · &nbsp; DATA ANALYSIS</sub></p>
-      <p><strong>STATUS:</strong> IN PROGRESS</p>
+A digital archive for Kashmiri literary heritage. Preserving poetry and literature through a searchable archive, language support, and digital preservation tools.
 
-      <h3>HEART DISEASE PREDICTION</h3>
-      <p>
-        A classification project exploring preprocessing, model training,
-        and evaluation on health-related data.
-      </p>
-      <p><sub>CLASSIFICATION &nbsp; · &nbsp; SCIKIT-LEARN</sub></p>
+`VITE` `SUPABASE` `PRESERVATION`
 
-      <h3>REAL ESTATE PRICE PREDICTION</h3>
-      <p>
-        A regression project focused on estimating property prices from
-        structured data, with attention to feature relationships and evaluation.
-      </p>
-      <p><sub>REGRESSION &nbsp; · &nbsp; PANDAS &nbsp; · &nbsp; SCIKIT-LEARN</sub></p>
-    </td>
-  </tr>
+[EXPLORE REPOSITORY ↗](https://github.com/aasirjaffer13/Adab-For-Kashaer)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ KASHMIRI OCR
+
+Exploring OCR for Kashmiri script through dataset preparation, vocabulary development, and model experimentation.
+
+`PYTHON` `DEEP LEARNING` `OCR`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ YECHUFRAUD
+
+An ongoing security-focused ML project exploring patterns in potentially fraudulent activity.
+
+`PYTHON` `MACHINE LEARNING` `SECURITY`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ HEART DISEASE PREDICTION
+
+A classification project exploring predictive modelling with structured health-related datasets.
+
+`SCIKIT-LEARN` `CLASSIFICATION`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ REAL ESTATE PRICE PREDICTION
+
+A regression project exploring property price estimation through data analysis and predictive modelling.
+
+`PANDAS` `REGRESSION` `PYTHON`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ THE NEXT EXPERIMENT
+
+Strengthening programming, algorithms, and deep learning foundations before taking on larger systems.
+
+`DSA` `JAVA` `DEEP LEARNING`
+
+</td>
+</tr>
 </table>
 
-<p align="center">
-  <sub>SELECTED PROJECTS &nbsp; · &nbsp; EXPERIMENTS &nbsp; · &nbsp; LEARNING BY BUILDING</sub>
-</p>
+## 03 / TECH STACK
 
-<hr />
+<div align="center">
 
-<h2 align="center">Ⅲ &nbsp; THE AREAS</h2>
+### LANGUAGES
 
-<p align="center"><strong>LANGUAGES & FOUNDATIONS</strong></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&labelColor=000000&color=000000" alt="Python" />
-  <img src="https://img.shields.io/badge/JAVA-000000?style=for-the-badge&labelColor=000000&color=000000" alt="Java" />
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&labelColor=000000&color=000000" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&labelColor=000000&color=000000" alt="C++" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&labelColor=000000&color=000000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&labelColor=000000&color=000000" alt="SQL" />
-</p>
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=ffffff)
+![Java](https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=ffffff)
+![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=ffffff)
+![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=ffffff)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=ffffff)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=postgresql&logoColor=ffffff)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>AI & MACHINE LEARNING</strong><br />
-      Machine Learning · Deep Learning · Model Evaluation · Feature Engineering
-      <br /><br />
-      <strong>COMPUTER VISION & LANGUAGE</strong><br />
-      Computer Vision · OCR · NLP · Semantic Search
-    </td>
-    <td width="50%" valign="top">
-      <strong>DATA & DEVELOPMENT</strong><br />
-      NumPy · Pandas · scikit-learn · Matplotlib · Jupyter
-      <br /><br />
-      <strong>TOOLS & PLATFORMS</strong><br />
-      Git · GitHub · VS Code · Google Colab · Vite · Supabase · Vercel
-    </td>
-  </tr>
-</table>
+### MACHINE LEARNING & DATA
 
-<p align="center">
-  <sub>FUNDAMENTALS &nbsp; / &nbsp; EXPERIMENTATION &nbsp; / &nbsp; EVALUATION &nbsp; / &nbsp; ITERATION</sub>
-</p>
+![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-111111?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-111111?style=flat-square&logo=plotly&logoColor=white)
 
-<hr />
+### TOOLS & PLATFORMS
 
-<h2 align="center">Ⅳ &nbsp; CURRENTLY LEARNING</h2>
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-111111?style=flat-square&logo=jupyter&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-111111?style=flat-square&logo=supabase&logoColor=white)
 
-<p align="center">
-  Data Structures & Algorithms with Java<br />
-  Deep learning foundations and model evaluation<br />
-  Natural language processing and retrieval-based systems<br />
-  Computer vision and OCR pipelines<br />
-  Software design, databases, and deployment
-</p>
+</div>
 
-<hr />
+## 04 / CURRENTLY LEARNING
 
-<h2 align="center">Ⅴ &nbsp; GITHUB RECORD</h2>
+<div align="center">
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aasirjaffer13&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasirjaffer13&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF" alt="Most used repository languages" />
-</p>
+<img src="https://img.shields.io/badge/01-JAVA%20%26%20DSA-222222?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-DEEP%20LEARNING-444444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-NLP%20%26%20OCR-666666?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-COMPUTER%20VISION-888888?style=for-the-badge"/>
 
-<p align="center">
-  <img width="78%" src="https://streak-stats.demolab.com?user=aasirjaffer13&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&stroke=FFFFFF&border=000000" alt="GitHub contribution streak" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aasirjaffer13&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area_color=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20HISTORY" width="100%" alt="GitHub contribution activity graph" />
-</p>
+## 05 / GITHUB ACTIVITY
 
-<p align="center"><sub>Statistics are provided by third-party services and may occasionally be unavailable or rate-limited.</sub></p>
+<div align="center">
 
-<hr />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aasirjaffer13&show_icons=true&hide_border=true&bg_color=09090b&title_color=ffffff&text_color=e4e4e7&icon_color=ffffff&include_all_commits=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasirjaffer13&layout=compact&hide_border=true&bg_color=09090b&title_color=ffffff&text_color=e4e4e7"/>
 
-<h2 align="center">Ⅵ &nbsp; CONNECT</h2>
+<br/>
 
-<p align="center">
-  Interested in thoughtful conversations around machine learning, computer vision,
-  language technology, and building useful software.
-</p>
+<img src="https://streak-stats.demolab.com?user=aasirjaffer13&hide_border=true&background=09090b&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a&currStreakNum=ffffff&sideNums=ffffff" width="82%"/>
 
-<p align="center">
-  <a href="https://github.com/aasirjaffer13">GITHUB</a>
-  &nbsp; † &nbsp;
-  <a href="https://www.linkedin.com/in/aasir-jaffer-88a826366/">LINKEDIN</a>
-  &nbsp; † &nbsp;
-  <a href="https://aasir-jaffer-portfolio.vercel.app">PORTFOLIO</a>
-  &nbsp; † &nbsp;
-  <a href="mailto:aasirjaffer15@gmail.com">EMAIL</a>
-</p>
+<br/>
 
-<blockquote>
-  <p><em>“The work should speak for itself.”</em></p>
-  <p><em>“Stay curious. Stay rigorous.”</em></p>
-</blockquote>
-<p align="center">
-  <img src=".github/assets/Why Plato Hated Democracy.jpeg" width=1600 alt="Aasir Jaffer Lone" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aasirjaffer13&bg_color=09090b&color=ffffff&line=dddddd&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,40:222222,75:666666,100:09090b&height=120&section=footer" width="100%" alt="Footer accent"/>
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+[GitHub](https://github.com/aasirjaffer13) • [LinkedIn](https://www.linkedin.com/in/aasir-jaffer-88a826366/) • [Portfolio](https://aasir-jaffer-portfolio.vercel.app) • [Email](mailto:aasirjaffer15@gmail.com)
+
+<img src=".github/assets/Why%20Plato%20Hated%20Democracy.jpeg" width="100%" alt="Closing artwork"/>
+
+<sub>© AASIR JAFFER LONE · BUILT WITH CURIOSITY.</sub>
+
+</div>
