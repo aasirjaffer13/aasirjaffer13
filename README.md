@@ -54,7 +54,7 @@
       <p><em>Build things that are useful. Understand the things you build.</em></p>
     </td>
     <td width="30%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasirjaffer13&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF" alt="Most used repository languages" width="100%" />
+      <img src=".github/assets/download.jpeg" width="100%" />
     </td>
   </tr>
 </table>
@@ -205,4 +205,6 @@
   <p><em>“The work should speak for itself.”</em></p>
   <p><em>“Stay curious. Stay rigorous.”</em></p>
 </blockquote>
-
+<p align="center">
+  <img src=".github/assets/Why Plato Hated Democracy.jpeg" width=1600 alt="Aasir Jaffer Lone" />
+</p>
