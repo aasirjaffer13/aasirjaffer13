@@ -1,6 +1,4 @@
- <!-- AASIR JAFFER | GITHUB PROFILE README -->
-
-<picture>
+ <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="Aasir Jaffer's GitHub profile" src="dark_mode.svg" width="100%" />
@@ -30,7 +28,7 @@ I'm a Computer Science undergraduate at **VIT Bhopal University**, specializing 
 
 My interests lie in understanding how intelligent systems work and translating that understanding into practical software and machine learning applications.
 
-I enjoy experimenting with datasets, developing models, exploring computer vision and natural language processing, and building projects that solve meaningful problems.
+I enjoy experimenting with datasets, developing models, exploring computer vision and natural language processing, and building projects that connect theoretical concepts with practical applications.
 
 - Currently strengthening my foundations in **Data Structures & Algorithms and Machine Learning**.
 - Exploring **Deep Learning, Computer Vision, and Natural Language Processing**.
@@ -39,25 +37,83 @@ I enjoy experimenting with datasets, developing models, exploring computer visio
 
 ---
 
-## Technical Stack
+## Technical Skills & Technologies
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" alt="Python Java C" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,bash&theme=dark" alt="Programming languages" />
 </p>
 
 ### Machine Learning & Data Science
 
 <p>
-  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow,numpy,pandas,matplotlib&theme=dark" alt="Machine Learning and Data Science" />
+  <img src="https://skillicons.dev/icons?i=sklearn,pytorch,tensorflow&theme=dark" alt="Machine learning frameworks" />
 </p>
 
-### Development Tools & Platforms
+`NumPy` · `Pandas` · `Scikit-learn` · `Matplotlib` · `Seaborn` · `SciPy` · `Jupyter Notebook`
+
+### Deep Learning & Artificial Intelligence
+
+`Neural Networks` · `Deep Learning` · `Supervised Learning` · `Unsupervised Learning` · `Classification` · `Regression` · `Model Evaluation` · `Feature Engineering` · `Hyperparameter Tuning` · `Transfer Learning`
+
+### Computer Vision
+
+`Optical Character Recognition (OCR)` · `Image Processing` · `Image Classification` · `Object Detection` · `OpenCV` · `CNNs` · `Image Augmentation` · `PyTorch`
+
+### Natural Language Processing
+
+`Text Preprocessing` · `Tokenization` · `Text Classification` · `TF-IDF` · `Semantic Search` · `Word Embeddings` · `Language Modeling` · `Retrieval-Augmented Generation (RAG)` · `Hugging Face`
+
+### Data Structures & Algorithms
+
+`Arrays` · `Strings` · `Linked Lists` · `Stacks` · `Queues` · `Trees` · `Graphs` · `Searching` · `Sorting` · `Recursion` · `Time Complexity` · `Space Complexity` · `Problem Solving`
+
+### Backend & Web Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux,docker,vercel,supabase&theme=dark" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=django,flask,fastapi,nodejs,express,html,css,react,vite&theme=dark" alt="Web development technologies" />
 </p>
+
+`REST APIs` · `API Integration` · `Authentication` · `CRUD Operations` · `Responsive Web Development`
+
+### Databases & Data Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,sqlite,mongodb&theme=dark" alt="Database technologies" />
+</p>
+
+`SQL` · `Relational Databases` · `Database Design` · `Query Optimization` · `Vector Databases`
+
+### Developer Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker,vercel,postman&theme=dark" alt="Developer tools" />
+</p>
+
+`Git` · `GitHub` · `VS Code` · `Jupyter Notebook` · `Google Colab` · `Docker` · `Postman` · `Vercel` · `GitHub Actions` · `Linux` · `PowerShell`
+
+### Cloud, Deployment & MLOps
+
+`Model Deployment` · `Model Serving` · `API Deployment` · `Environment Management` · `Virtual Environments` · `CI/CD Fundamentals` · `Cloud Computing Fundamentals`
+
+### Research & Emerging Technologies
+
+`AI Research` · `Model Optimization` · `Neuromorphic Computing` · `Bayesian Methods` · `Large Language Models (LLMs)` · `Generative AI` · `Prompt Engineering` · `Digital Language Preservation`
+
+---
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Computer Vision & Intelligent OCR
+- Natural Language Processing
+- AI for Low-Resource Languages
+- Cybersecurity & Machine Learning
+- Neuromorphic Computing
+- Applied AI Research
+- Intelligent Software Systems
 
 ---
 
@@ -70,7 +126,7 @@ An OCR project focused on recognizing and processing Kashmiri script, contributi
 
 - Working with a dataset of approximately 40,000 samples.
 - Exploring character recognition and text-processing pipelines.
-- Interested in improving OCR performance for underrepresented languages.
+- Improving OCR capabilities for underrepresented languages.
 
 ### 02. Heart Disease Prediction
 **Machine Learning | Healthcare Analytics**
@@ -90,9 +146,13 @@ A regression-based machine learning project that estimates property prices using
 - Feature engineering and model training.
 - Predictive analysis using Scikit-learn.
 
+<div align="center">
+
 <a href="https://github.com/aasirjaffer13/real-estate-price-prediction-project">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=aasirjaffer13&repo=real-estate-price-prediction-project&theme=github_dark&hide_border=true" alt="Real Estate Price Prediction repository" />
 </a>
+
+</div>
 
 ### 04. Adab for Kasheer
 **Language Technology | Digital Heritage | Web Development**
@@ -104,7 +164,7 @@ An initiative focused on preserving Kashmiri literary heritage through digital a
 ## Current Learning & Exploration
 
 | Area | Focus |
-|---|---|
+|:---|:---|
 | Machine Learning | Model development, evaluation, feature engineering |
 | Deep Learning | Neural networks and representation learning |
 | Computer Vision | Image processing and OCR |
@@ -122,7 +182,7 @@ An initiative focused on preserving Kashmiri literary heritage through digital a
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aasirjaffer13&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=aasirjaffer13&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
